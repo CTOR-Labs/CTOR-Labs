@@ -125,3 +125,6 @@ This repository contains:
 
 CTOR‑Labs is the **architectural and conceptual center** of the entire CTOR ecosystem.
 
+# 📌You can support our developments through
+https://www.paypal.com/ncp/payment/Y2SNXPR3Q3GZE
+
