@@ -23,6 +23,9 @@ All development projects are divided into two categories:
 - Open repositories are intended for collaborative work in specific areas. They serve as a foundation for understanding problems and developing solutions based on game mechanics.
 - Closed repositories are used for storing and developing projects that may eventually become commercial. Access to these is restricted to team members.
 
+Scientific publications by Dr. Bronn
+- https://github.com/CTOR-Labs/CTOR-Labs/blob/main/docs/science/papers/DR_BRONN_SCIENCE_STORY_ENG.md
+
 ---
 ## 🎮 Rules and Gameplay Overview  
 
