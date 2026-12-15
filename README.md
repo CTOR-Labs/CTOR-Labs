@@ -13,12 +13,6 @@ As part of our broader research mission, one promising direction for advancing t
 Casual variants, designed to support rapid training and refinement of human strategic thinking, could reach even larger audiences. Commercial editions may be developed and published by independent studios under license from the copyright holder, CTOR GAME Inc., enabling wider dissemination while preserving the scientific foundations of the project.
 ---
 
-# CTOR‑Labs  
-### Research Laboratory for Collective Intelligence, Hybrid Cognition, and CAI Systems
-
-CTOR is a next‑generation abstract strategy game built on a toroidal board.  
-It is intentionally more complex than Go and designed to explore deep strategic reasoning, multi‑agent collaboration, and collective artificial intelligence.
-
 There are many potential avenues for evolving the gameplay:
 Tournaments involving humans and bots, casual games, and team-based matches (1000 vs. 1000 players on large screens).
 Modeling AI mechanics featuring the collective behavior of AI agents, as well as university-level courses on AI.
