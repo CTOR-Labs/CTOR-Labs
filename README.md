@@ -47,7 +47,7 @@ https://github.com/CTOR-Labs/CTOR-Labs/blob/main/docs/science/papers/ctor-new-go
 
 ---
 
-# 📌 AlphaCTOR
+# 📌 AlphaCTOR (private)
 General Description of the Current Version
 https://drbronn.substack.com/p/the-collective-unconscious-of-machines 
 
@@ -56,7 +56,7 @@ Within the CTOR ecosystem, we study the emergent collective behavior of multi-ag
 A free version of the platform is available at the link.
 https://alphactorvcv1.vercel.app/
 
-# 📌 Projects at a Glance
+# 📌 Projects at a Glance (public sources)
 
 CTOR-Labs supports several research tracks, each representing a distinct mode of interaction within the CTOR environment.
 
