@@ -49,6 +49,7 @@ https://github.com/CTOR-Labs/CTOR-Labs/blob/main/docs/science/papers/ctor-new-go
 
 # 📌 AlphaCTOR
 General Description of the Current Version
+https://drbronn.substack.com/p/the-collective-unconscious-of-machines 
 
 A research platform for analyzing the abstract mathematical game CTOR—played on a 2D torus—which serves as a testbed for investigating the safety of multi-agent reinforcement learning (MARL) systems, based on cellular automata with global connectivity.
 Within the CTOR ecosystem, we study the emergent collective behavior of multi-agent systems operating in a "zero-communication" mode. Our mathematical model directly inherits principles from Stephen Wolfram’s theory of cellular automata: agents make decisions autonomously, relying solely on local observations of their environment, without any explicit exchange of messages. The use of a toroidal game space eliminates boundary effects, allowing for the observation of complex spatiotemporal macrostructures (corresponding to "Class IV" in Wolfram’s classification) that arise purely from implicit coordination.
