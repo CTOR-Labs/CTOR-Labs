@@ -1,7 +1,9 @@
 <img src="https://raw.githubusercontent.com/CTOR-Labs/CTOR-Labs/main/CTOR%20LOGO%20APP%20horisont%201%20(2).png" 
      alt="CTOR Logo" width="260" align="right">
 # CTOR‑Labs  
-### CTOR-Labs serves as the central gateway to the working repositories of the CTOR game ecosystem and its applications across various fields of activity. CTOR‑Labs: Open-source software and documentation available under the MIT License.
+### CTOR-Labs serves as the central gateway to the CTOR ecosystem, providing access to public repositories, research initiatives, and development projects across multiple application domains.
+
+Open-source software and documentation contained in public repositories are available under the MIT License. Private repositories, proprietary research materials, trademarks, unpublished manuscripts, and commercial assets of CTOR GAME Inc. are not included in the MIT License unless explicitly stated otherwise.
 
 ---
 # 📌 Mission
