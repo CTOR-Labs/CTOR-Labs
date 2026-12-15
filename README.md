@@ -10,7 +10,6 @@ Our mission is to explore various spheres of CTOR game application by creating p
 
 As part of our broader research mission, one promising direction for advancing this domain of AI is the development of commercial products built on the CTOR framework. The potential user base for such systems is comparable to the global communities of chess and Go players — hundreds of millions of individuals engaged in structured strategic reasoning.
 
-Casual variants, designed to support rapid training and refinement of human strategic thinking, could reach even larger audiences. Commercial editions may be developed and published by independent studios under license from the copyright holder, CTOR GAME Inc., enabling wider dissemination while preserving the scientific foundations of the project.
 ---
 
 There are many potential avenues for evolving the gameplay:
