@@ -102,11 +102,11 @@ Stephen Wolfram (Wolfram Research) — I utilize his theory of Cellular Automata
 https://en.wikipedia.org/wiki/Stephen_Wolfram
 
 Alexey Pajitnov (Tetris) — he provides me with advice regarding game mechanics.
-This is a former student of mine—a brilliant scientist:
 
 Ilya Rybak - (Drexel University, USA) Network Consultant
 https://drexel.edu/medicine/faculty/profiles/ilya-rybak/
 
+This is a former student of mine—a brilliant scientist:
 Andrew Adamatzki (Western University, UK)
 https://en.wikipedia.org/wiki/Andrew_Adamatzki
 
