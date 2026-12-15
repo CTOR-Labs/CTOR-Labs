@@ -18,9 +18,10 @@ Modeling AI mechanics featuring the collective behavior of AI agents, as well as
 
 # 📌 A New Evolutionary Branch of Artificial Intelligence
 
-CAI (Collective Artificial Intelligence) represents a new class of intelligence emerging from interacting agents — human and artificial — operating within a shared cognitive environment.
+All development projects are divided into two categories:
 
-CTOR Labs. is the first experimental platform designed specifically to study this phenomenon.
+- Open repositories are intended for collaborative work in specific areas. They serve as a foundation for understanding problems and developing solutions based on game mechanics.
+- Closed repositories are used for storing and developing projects that may eventually become commercial. Access to these is restricted to team members.
 
 ---
 ## 🎮 Rules and Gameplay Overview  
