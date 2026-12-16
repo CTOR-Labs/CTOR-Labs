@@ -125,6 +125,25 @@ This repository contains:
 
 CTOR‑Labs is the **architectural and conceptual center** of the entire CTOR ecosystem.
 
+# 📌 Intellectual Property & Licensing
+
+
+CTOR-Labs serves as the public gateway to the CTOR ecosystem and its open-source development initiatives.
+Open-Source Components
+Repositories that are publicly available under the MIT License are intended to support research, education, experimentation, and community collaboration. The MIT License applies only to the source code, documentation, and other materials explicitly included within those public repositories.
+Proprietary Assets
+The following assets are not included in the MIT License unless explicitly stated otherwise:
+
+- CTOR®, AlphaCTOR™, and related trademarks, logos, and branding
+- Private repositories and unpublished source code
+- Proprietary research materials and internal development projects
+- Commercial products and services developed by CTOR GAME Inc.
+- Unpublished manuscripts, datasets, analyses, and research results
+- Intellectual property subject to separate agreements or licenses
+Commercial Use and Collaboration
+Public repositories may be used in accordance with the terms of the MIT License. Access to private repositories or collaboration on proprietary projects does not imply any transfer of ownership, IP rights, or licensing beyond those expressly granted in writing.
+For commercial licensing, research partnerships, or intellectual property inquiries, please contact CTOR GAME Inc.
+
 # 📌You can support our developments through
 https://www.paypal.com/ncp/payment/Y2SNXPR3Q3GZE
 
